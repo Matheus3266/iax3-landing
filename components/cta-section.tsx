@@ -17,7 +17,7 @@ export default function CTASection() {
           Comece a Automatizar Seu Atendimento Hoje
         </h2>
         <p className="text-lg text-muted-foreground mb-8">
-          Junte-se a centenas de provedores de internet que já transformaram seu suporte com IAX3
+          Junte-se a outros negócios que já transformaram seu atendimento, financeiro e suporte com IAX3
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
@@ -35,7 +35,7 @@ export default function CTASection() {
         </div>
 
         <p className="text-sm text-muted-foreground">
-          ✓ Sem cartão de crédito necessário • ✓ Setup em 48 horas • ✓ Suporte dedicado
+          ✓ Sem cartão de crédito necessário • ✓ Plataforma liberada em 48 horas • ✓ Suporte dedicado
         </p>
       </div>
     </section>

@@ -57,9 +57,12 @@ export default function Header({ scrolled }: HeaderProps) {
             </button>
           </Link>
 
-          <button className="px-6 py-2 rounded-lg bg-gradient-to-r from-primary to-accent text-primary-foreground hover:shadow-lg hover:shadow-primary/50 transition-all">
-            Começar Agora
-          </button>
+          {/* BOTÃO ATUALIZADO */}
+          <Link href="https://app.iax3.com.br/signup">
+            <button className="px-6 py-2 rounded-lg bg-gradient-to-r from-primary to-accent text-primary-foreground hover:shadow-lg hover:shadow-primary/50 transition-all">
+              Começar Agora
+            </button>
+          </Link>
         </div>
 
         {/* Mobile menu button */}
@@ -97,9 +100,12 @@ export default function Header({ scrolled }: HeaderProps) {
               </button>
             </Link>
 
-            <button className="px-6 py-2 rounded-lg bg-gradient-to-r from-primary to-accent text-primary-foreground hover:shadow-lg">
-              Começar Agora
-            </button>
+            {/* BOTÃO MOBILE ATUALIZADO */}
+            <Link href="https://app.iax3.com.br/signup">
+              <button className="px-6 py-2 rounded-lg bg-gradient-to-r from-primary to-accent text-primary-foreground hover:shadow-lg">
+                Começar Agora
+              </button>
+            </Link>
           </div>
         </div>
       )}

@@ -16,7 +16,6 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-muted-foreground text-sm">
-              Atendimento inteligente para provedores de internet
             </p>
           </div>
 
@@ -27,7 +26,6 @@ export default function Footer() {
               <li><a href="#" className="hover:text-primary transition-colors">Recursos</a></li>
               <li><a href="#" className="hover:text-primary transition-colors">Preços</a></li>
               <li><a href="#" className="hover:text-primary transition-colors">Segurança</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Roadmap</a></li>
             </ul>
           </div>
 
@@ -36,8 +34,7 @@ export default function Footer() {
             <h4 className="font-semibold mb-4">Empresa</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li><a href="#" className="hover:text-primary transition-colors">Sobre</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Blog</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Contato</a></li>
+              <li><a href="#" className="hover:text-primary transition-colors">Instagram</a></li>
               <li><a href="#" className="hover:text-primary transition-colors">Carreiras</a></li>
             </ul>
           </div>
@@ -64,7 +61,7 @@ export default function Footer() {
 
         <div className="border-t border-primary/20 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
-            <p>&copy; 2025 IAX3. Todos os direitos reservados.</p>
+            <p>&copy; 2020 IAX3. Todos os direitos reservados.</p>
             <div className="flex gap-6">
               <a href="#" className="hover:text-primary transition-colors">Privacidade</a>
               <a href="#" className="hover:text-primary transition-colors">Termos</a>

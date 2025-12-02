@@ -1,139 +1,138 @@
-[00:00:04.108] Server  LOG      ✓ Ready in 2.9s
-[00:00:14.651] Server  LOG      ○ Compiling / ...
-[00:00:15.458] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[00:00:06.317] Server  LOG      ✓ Ready in 4.5s
+[00:00:09.383] Server  LOG      ○ Compiling / ...
+[00:00:11.204] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[00:00:16.226] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:16.483] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:00:17.482] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:00:17.482] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:00:17.482] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764117625290}
-[00:17:11.976] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[00:00:11.494] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[00:17:15.798] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[00:00:12.283] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:12.342] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:12.557] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:12.557] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:12.557] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764638018917}
+[00:00:12.557] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:12.629] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:12.629] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:12.629] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:12.629] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764638018994}
+[00:00:29.959] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[00:17:50.581] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[00:00:30.249] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[00:17:55.986] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[00:00:30.551] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:30.756] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:30.756] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:30.756] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764638037119}
+[00:00:30.756] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:30.852] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:31.039] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:31.040] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:31.040] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764638037396}
+[00:00:31.040] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:01:53.265] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[00:18:13.487] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[00:01:53.878] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:54.090] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:01:54.090] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:01:54.090] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764638120448}
+[00:01:54.090] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:02:01.621] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[00:18:24.942] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[00:34:12.574] Server  LOG      ✓ Compiled in 73ms
-[00:37:39.626] Server  LOG      ✓ Compiled in 51ms
-[00:37:45.564] Server  LOG      ✓ Compiled in 64ms
-[00:39:44.848] Server  LOG      ✓ Compiled in 55ms
-[00:39:57.757] Server  LOG      ✓ Compiled in 86ms
-[00:39:57.876] Browser ERROR   ./components/testimonials-section.tsx:14:14
+[00:02:02.270] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:02.465] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:02.465] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:02.465] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764638128820}
+[00:02:02.465] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:06:44.818] Server  LOG      ✓ Compiled in 131ms
+[00:06:44.936] Browser ERROR   ./components/features-section.tsx:9:20
 Parsing ecmascript source code failed
-  12 |     },
-  13 |     {
-> 14 |       quote: 'A integração com nossos sistemas foi perfeita. Implementamos em 48 ho
-     |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  15 |       ras e já estamos economizando 40% em custos operacionais.',
-  16 |       author: 'Maria Costa',
-  17 |       company: 'Internet Brasil',
+   7 |     {
+   8 |       title: 'Chatbot WhatsApp Inteligente',
+>  9 |       description: 'Automatize os 
+     |                    ^^^^^^^^^^^^^^^
+  10 |       principais processos de atendimento',
+  11 |       capabilities: [
+  12 |         'Envio automático de 2ª via de faturas',
 
 Unterminated string constant
 
 Import traces:
   Client Component Browser:
-    ./components/testimonials-section.tsx [Client Component Browser]
+    ./components/features-section.tsx [Client Component Browser]
     ./app/page.tsx [Client Component Browser]
     ./app/page.tsx [Server Component]
 
   Client Component SSR:
-    ./components/testimonials-section.tsx [Client Component SSR]
+    ./components/features-section.tsx [Client Component SSR]
     ./app/page.tsx [Client Component SSR]
     ./app/page.tsx [Server Component]
-[00:39:59.338] Browser ERROR   ./components/testimonials-section.tsx:14:14
+[00:06:46.191] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[00:08:38.160] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[00:08:38.687] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:38.872] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:08:38.873] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:08:38.873] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#seguranca color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#seguranca","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764638525224}
+[00:08:38.873] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:09:37.313] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[00:09:37.956] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:38.134] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:38.134] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:09:38.134] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764638584475}
+[00:09:38.134] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:13:02.473] Server  LOG      ✓ Compiled in 110ms
+[00:13:10.603] Server  LOG      ✓ Compiled in 94ms
+[00:13:16.281] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[00:13:16.765] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:16.949] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:13:16.949] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:13:16.949] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764638803279}
+[00:13:16.949] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:13:22.440] Server  LOG      ✓ Compiled in 95ms
+[00:13:25.317] Server  LOG      ✓ Compiled in 100ms
+[00:13:49.826] Server  LOG      ✓ Compiled in 84ms
+[00:13:58.169] Server  LOG      ✓ Compiled in 81ms
+[00:14:04.743] Server  LOG      ✓ Compiled in 96ms
+[00:19:29.922] Server  LOG      ✓ Compiled in 94ms
+[00:19:33.855] Server  LOG      ✓ Compiled in 84ms
+[00:19:34.938] Server  LOG      ✓ Compiled in 68ms
+[00:19:37.387] Server  LOG      ✓ Compiled in 103ms
+[00:19:43.355] Server  LOG      ✓ Compiled in 82ms
+[00:20:05.905] Server  LOG      ✓ Compiled in 94ms
+[00:20:18.739] Server  LOG      ✓ Compiled in 82ms
+[00:20:21.769] Server  LOG      ✓ Compiled in 93ms
+[00:22:13.925] Server  LOG      ✓ Compiled in 92ms
+[00:22:22.086] Server  LOG      ✓ Compiled in 81ms
+[00:22:23.942] Server  LOG      ✓ Compiled in 101ms
+[00:22:25.684] Server  LOG      ✓ Compiled in 101ms
+[00:22:35.767] Server  LOG      ✓ Compiled in 83ms
+[00:24:57.012] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[00:24:57.744] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:24:57.934] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:24:57.934] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:24:57.934] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:24:57.934] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764639504271}
+[00:26:56.085] Server  LOG      ✓ Compiled in 85ms
+[00:27:00.937] Server  LOG      ✓ Compiled in 75ms
+[00:27:03.647] Server  LOG      ✓ Compiled in 81ms
+[00:27:15.796] Server  LOG      ✓ Compiled in 87ms
+[00:27:15.902] Browser ERROR   ./components/header.tsx:103:20
 Parsing ecmascript source code failed
-  12 |     },
-  13 |     {
-> 14 |       quote: 'A integração com nossos sistemas foi perfeita. Implementamos em 48 ho
-     |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  15 |       
-  16 |       ras e já estamos economizando 40% em custos operacionais.',
-  17 |       author: 'Maria Costa',
+  101 |               Começar Agora
+  102 |             </button>
+> 103 |             </Link>
+      |                    ^
+> 104 |           </div>
+      | ^^^^^^^^^^^
+  105 |         </div>
+  106 |       )}
+  107 |     </header>
 
-Unterminated string constant
-
-Import traces:
-  Client Component Browser:
-    ./components/testimonials-section.tsx [Client Component Browser]
-    ./app/page.tsx [Client Component Browser]
-    ./app/page.tsx [Server Component]
-
-  Client Component SSR:
-    ./components/testimonials-section.tsx [Client Component SSR]
-    ./app/page.tsx [Client Component SSR]
-    ./app/page.tsx [Server Component]
-[00:40:01.369] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[00:40:24.573] Server  LOG      ✓ Compiled in 65ms
-[00:40:33.349] Server  LOG      ✓ Compiled in 47ms
-[00:40:41.422] Server  LOG      ✓ Compiled in 54ms
-[00:40:45.003] Server  LOG      ✓ Compiled in 65ms
-[00:40:46.381] Server  LOG      ✓ Compiled in 70ms
-[00:40:54.232] Server  LOG      ✓ Compiled in 49ms
-[00:41:11.909] Server  LOG      ✓ Compiled in 56ms
-[01:11:48.442] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:11:49.367] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:11:49.622] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:11:50.279] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:11:50.279] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:11:50.279] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764121918044}
-[01:11:51.708] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /_not-found. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:12:21.874] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:12:22.093] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:12:22.270] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:12:22.270] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:12:22.270] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764121950024}
-[01:12:22.270] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:15:37.328] Server  LOG      ✓ Compiled in 141ms
-[01:15:39.637] Server  LOG      ✓ Compiled in 65ms
-[01:18:40.940] Server  LOG      ✓ Compiled in 55ms
-[01:18:57.207] Server  LOG      ✓ Compiled in 49ms
-[01:19:00.457] Server  LOG      ✓ Compiled in 53ms
-[01:19:04.706] Server  LOG      ✓ Compiled in 49ms
-[01:19:27.993] Server  LOG      ✓ Compiled in 84ms
-[01:34:08.281] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:34:08.827] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:34:09.002] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:34:09.002] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:34:09.002] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764123256735}
-[01:34:09.002] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:34:09.858] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:34:10.046] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:34:10.212] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:34:10.212] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:34:10.212] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764123257938}
-[01:34:10.212] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:41:27.329] Server  LOG      ✓ Compiled in 66ms
-[01:41:29.058] Server  LOG      ✓ Compiled in 69ms
-[01:51:54.283] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:51:54.643] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:51:54.828] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:51:54.829] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:51:54.829] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764124322546}
-[01:51:54.829] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:54:26.699] Server  LOG      ✓ Compiled in 115ms
-[01:54:27.476] Browser ERROR   ./components/header.tsx:59:29
-Parsing ecmascript source code failed
-  57 |           </Link>
-  58 |
-> 59 |           <button className="px-6 py-2 rounded-lg bg-gradient-to-r from-primary to-accent text-prima
-     |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-> 60 |
-     | ^
-
-Unterminated string constant
+Expected '</', got 'jsx text (
+          )'
 
 Import traces:
   Client Component Browser:
@@ -145,29 +144,20 @@ Import traces:
     ./components/header.tsx [Client Component SSR]
     ./app/page.tsx [Client Component SSR]
     ./app/page.tsx [Server Component]
-[01:54:31.049] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:54:31.479] Browser ERROR   uncaughtError: Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
-
-Check the render method of `Home`.
-[01:54:32.363] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:54:32.463] Server  LOG      ✓ Compiled in 120ms
-[01:54:32.494] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[01:54:33.004] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:54:33.485] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:54:33.485] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:54:33.485] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764124480960}
-[01:55:10.033] Server  LOG      ✓ Compiled in 62ms
-[01:55:10.488] Browser ERROR   ./components/header.tsx:52:13
+[00:27:18.855] Browser ERROR   ./components/header.tsx:103:20
 Parsing ecmascript source code failed
-  50 |
-  51 |         <div className="hidden md:flex items-center gap-4">
-> 52 |           <L
-     |             ^
-  53 |
+  101 |               Começar Agora
+  102 |             </button>
+> 103 |             </Link>
+      |                    ^
+> 104 |           </div>
+      | ^^^^^^^^^^^
+  105 |         </div>
+  106 |       )}
+  107 |     </header>
 
-Expected '</', got '<eof>'
+Expected '</', got 'jsx text (
+          )'
 
 Import traces:
   Client Component Browser:
@@ -179,21 +169,20 @@ Import traces:
     ./components/header.tsx [Client Component SSR]
     ./app/page.tsx [Client Component SSR]
     ./app/page.tsx [Server Component]
-[01:55:13.128] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
-Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:55:13.490] Browser ERROR   uncaughtError: Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
-
-Check the render method of `Home`.
-[01:55:15.894] Server  LOG      ✓ Compiled in 51ms
-[01:55:16.487] Browser ERROR   ./components/header.tsx:52:13
+[00:27:22.422] Browser ERROR   ./components/header.tsx:103:20
 Parsing ecmascript source code failed
-  50 |
-  51 |         <div className="hidden md:flex items-center gap-4">
-> 52 |           <L
-     |             ^
-  53 |
+  101 |               Começar Agora
+  102 |             </button>
+> 103 |             </Link>
+      |                    ^
+> 104 |           </div>
+      | ^^^^^^^^^^^
+  105 |         </div>
+  106 |       )}
+  107 |     </header>
 
-Expected '</', got '<eof>'
+Expected '</', got 'jsx text (
+          )'
 
 Import traces:
   Client Component Browser:
@@ -205,50 +194,212 @@ Import traces:
     ./components/header.tsx [Client Component SSR]
     ./app/page.tsx [Client Component SSR]
     ./app/page.tsx [Server Component]
-[01:55:17.743] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[01:55:17.774] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[00:27:23.730] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:55:17.910] Server  ERROR   C:\Users\matheusnp\Desktop\v0-itax-3-landing-page\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[01:55:17.916] Server  ERROR    ⨯ Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
-[01:55:17.932] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[00:27:31.697] Server  LOG      ✓ Compiled in 94ms
+[00:27:48.086] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:55:18.210] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:55:18.481] Browser ERROR   uncaughtError: Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+[00:27:48.733] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:48.922] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:27:48.923] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:27:48.923] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764639675248}
+[00:27:48.923] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:28:02.663] Server  LOG      ✓ Compiled in 90ms
+[00:28:24.582] Server  LOG      ✓ Compiled in 109ms
+[00:28:31.362] Server  LOG      ✓ Compiled in 94ms
+[00:28:31.468] Browser ERROR   ./components/header.tsx:104:17
+Parsing ecmascript source code failed
+  102 |             </button>
+  103 |             
+> 104 |           </div>
+      |                 ^
+> 105 |         </div>
+      | ^^^^^^^^^
+  106 |       )}
+  107 |     </header>
+  108 |   )
 
-Check the render method of `Home`.
-[01:55:20.907] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+Expected '</', got 'jsx text (
+        )'
+
+Import traces:
+  Client Component Browser:
+    ./components/header.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/header.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:28:34.167] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:55:21.058] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[01:55:21.372] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:55:22.482] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:55:22.482] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:55:22.482] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764124529322}
-[01:55:32.699] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:55:39.853] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[00:28:41.708] Server  LOG      ✓ Compiled in 77ms
+[00:28:54.745] Server  LOG      ✓ Compiled in 93ms
+[00:28:54.854] Browser ERROR   ./components/header.tsx:103:22
+Parsing ecmascript source code failed
+  101 |               Começar Agora
+  102 |             </button></Link>
+> 103 |             </button>
+      |                      ^
+> 104 |             
+      | ^^^^^^^^^^^^
+> 105 |           </div>
+      | ^^^^^^^^^^^
+  106 |         </div>
+  107 |       )}
+  108 |     </header>
+
+Expected '</', got 'jsx text (
+            
+          )'
+
+Import traces:
+  Client Component Browser:
+    ./components/header.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/header.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:28:59.164] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:55:40.398] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:55:40.603] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:55:40.603] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:55:40.603] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764124548322}
-[01:55:40.603] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:55:47.354] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[00:29:33.218] Server  LOG      ✓ Compiled in 66ms
+[00:29:34.976] Server  LOG      ✓ Compiled in 98ms
+[00:29:51.835] Server  LOG      ✓ Compiled in 85ms
+[00:30:02.208] Server  LOG      ✓ Compiled in 81ms
+[00:30:10.434] Server  LOG      ✓ Compiled in 89ms
+[00:30:13.433] Server  LOG      ✓ Compiled in 125ms
+[00:30:23.065] Server  LOG      ✓ Compiled in 109ms
+[00:30:27.081] Server  LOG      ✓ Compiled in 80ms
+[00:31:22.703] Server  LOG      ✓ Compiled in 79ms
+[00:31:25.395] Server  LOG      ✓ Compiled in 93ms
+[00:31:41.391] Server  LOG      ✓ Compiled in 86ms
+[00:32:58.293] Server  LOG      ✓ Compiled in 90ms
+[00:33:06.601] Server  LOG      ✓ Compiled in 93ms
+[00:33:46.696] Server  LOG      ✓ Compiled in 80ms
+[00:34:05.223] Server  LOG      ✓ Compiled in 78ms
+[00:34:09.940] Server  LOG      ✓ Compiled in 79ms
+[00:34:33.859] Server  LOG      ✓ Compiled in 94ms
+[00:34:41.892] Server  LOG      ✓ Compiled in 88ms
+[00:35:02.857] Server  LOG      ✓ Compiled in 84ms
+[00:35:04.177] Server  LOG      ✓ Compiled in 97ms
+[00:35:05.898] Server  LOG      ✓ Compiled in 92ms
+[00:37:51.020] Server  LOG      ✓ Compiled in 98ms
+[00:39:25.500] Server  LOG      ✓ Compiled in 132ms
+[00:39:38.525] Server  LOG      ✓ Compiled in 107ms
+[00:39:51.236] Server  LOG      ✓ Compiled in 116ms
+[00:42:21.123] Server  LOG      ✓ Compiled in 92ms
+[00:42:23.892] Server  LOG      ✓ Compiled in 113ms
+[00:42:40.418] Server  LOG      ✓ Compiled in 83ms
+[00:42:41.640] Server  LOG      ✓ Compiled in 88ms
+[00:42:57.708] Server  LOG      ✓ Compiled in 79ms
+[00:43:02.130] Server  LOG      ✓ Compiled in 101ms
+[00:50:31.351] Server  LOG      ✓ Compiled in 111ms
+[00:52:14.668] Server  LOG      ✓ Compiled in 135ms
+[00:52:26.580] Server  LOG      ✓ Compiled in 205ms
+[00:52:49.236] Server  LOG      ✓ Compiled in 120ms
+[00:55:04.142] Server  LOG      ✓ Compiled in 108ms
+[00:55:23.211] Server  LOG      ✓ Compiled in 100ms
+[00:55:37.052] Server  LOG      ✓ Compiled in 134ms
+[00:55:38.071] Server  LOG      ✓ Compiled in 91ms
+[00:55:50.490] Server  LOG      ✓ Compiled in 88ms
+[00:55:56.075] Server  LOG      ✓ Compiled in 85ms
+[00:55:57.622] Server  LOG      ✓ Compiled in 85ms
+[00:56:05.204] Server  LOG      ✓ Compiled in 107ms
+[00:56:08.635] Server  LOG      ✓ Compiled in 94ms
+[00:56:09.786] Server  LOG      ✓ Compiled in 179ms
+[00:56:28.364] Server  LOG      ✓ Compiled in 93ms
+[00:56:31.746] Server  LOG      ✓ Compiled in 90ms
+[00:56:32.864] Server  LOG      ✓ Compiled in 91ms
+[00:56:42.269] Server  LOG      ✓ Compiled in 85ms
+[00:56:45.827] Server  LOG      ✓ Compiled in 92ms
+[00:56:49.223] Server  LOG      ✓ Compiled in 89ms
+[00:56:53.512] Server  LOG      ✓ Compiled in 84ms
+[00:56:56.225] Server  LOG      ✓ Compiled in 114ms
+[00:56:58.978] Server  LOG      ✓ Compiled in 124ms
+[00:57:01.578] Server  LOG      ✓ Compiled in 92ms
+[01:01:47.743] Server  LOG      ✓ Compiled in 101ms
+[01:01:51.487] Server  LOG      ✓ Compiled in 80ms
+[01:01:51.575] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. Resposta Instantânea
+[01:01:56.978] Server  LOG      ✓ Compiled in 94ms
+[01:02:03.577] Server  LOG      ✓ Compiled in 119ms
+[01:02:04.928] Server  LOG      ✓ Compiled in 96ms
+[01:02:07.456] Server  LOG      ✓ Compiled in 88ms
+[01:02:35.829] Server  LOG      ✓ Compiled in 121ms
+[01:02:58.588] Server  LOG      ✓ Compiled in 90ms
+[01:03:01.937] Server  LOG      ✓ Compiled in 90ms
+[01:03:35.393] Server  LOG      ✓ Compiled in 88ms
+[01:03:43.401] Server  LOG      ✓ Compiled in 102ms
+[01:03:51.663] Server  LOG      ✓ Compiled in 84ms
+[01:04:02.288] Server  LOG      ✓ Compiled in 105ms
+[01:04:36.039] Server  LOG      ✓ Compiled in 74ms
+[01:08:00.381] Server  LOG      ✓ Compiled in 102ms
+[01:08:04.546] Server  LOG      ✓ Compiled in 93ms
+[01:08:06.835] Server  LOG      ✓ Compiled in 79ms
+[01:08:17.897] Server  LOG      ✓ Compiled in 90ms
+[01:08:29.985] Server  LOG      ✓ Compiled in 74ms
+[01:08:32.175] Server  LOG      ✓ Compiled in 102ms
+[01:09:09.550] Server  LOG      ✓ Compiled in 89ms
+[01:10:09.918] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:55:47.917] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:55:48.121] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:55:48.121] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:55:48.121] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764124555838}
-[01:55:48.121] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:55:52.479] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[01:10:10.741] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:10:10.925] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:10:10.925] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:10:10.925] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764642217215}
+[01:10:10.925] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:22:25.607] Server  LOG      ✓ Compiled in 109ms
+[01:22:26.861] Server  LOG      ✓ Compiled in 85ms
+[01:22:41.552] Server  LOG      ✓ Compiled in 88ms
+[01:22:44.070] Server  LOG      ✓ Compiled in 83ms
+[01:22:50.860] Server  LOG      ✓ Compiled in 74ms
+[01:22:53.803] Server  LOG      ✓ Compiled in 68ms
+[01:23:01.796] Server  LOG      ✓ Compiled in 77ms
+[01:23:11.051] Server  LOG      ✓ Compiled in 72ms
+[01:23:14.495] Server  LOG      ✓ Compiled in 83ms
+[01:23:18.583] Server  LOG      ✓ Compiled in 106ms
+[01:23:28.791] Server  LOG      ✓ Compiled in 96ms
+[01:23:32.609] Server  LOG      ✓ Compiled in 81ms
+[01:23:34.994] Server  LOG      ✓ Compiled in 104ms
+[01:23:46.879] Server  LOG      ✓ Compiled in 81ms
+[01:23:47.951] Server  LOG      ✓ Compiled in 78ms
+[01:24:21.270] Server  LOG      ✓ Compiled in 86ms
+[01:24:23.152] Server  LOG      ✓ Compiled in 87ms
+[01:26:08.594] Server  LOG      ✓ Compiled in 84ms
+[01:26:19.244] Server  LOG      ✓ Compiled in 78ms
+[01:26:32.211] Server  LOG      ✓ Compiled in 80ms
+[01:29:37.159] Server  LOG      ✓ Compiled in 82ms
+[01:29:38.848] Server  LOG      ✓ Compiled in 85ms
+[01:29:41.319] Server  LOG      ✓ Compiled in 81ms
+[01:29:52.265] Server  LOG      ✓ Compiled in 93ms
+[01:30:10.046] Server  LOG      ✓ Compiled in 79ms
+[01:30:11.994] Server  LOG      ✓ Compiled in 98ms
+[01:30:14.171] Server  LOG      ✓ Compiled in 104ms
+[01:31:44.434] Server  LOG      ✓ Compiled in 131ms
+[01:31:57.565] Server  LOG      ✓ Compiled in 71ms
+[01:32:15.156] Server  LOG      ✓ Compiled in 102ms
+[01:32:33.507] Server  LOG      ✓ Compiled in 88ms
+[01:35:46.723] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[01:55:53.094] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:55:53.331] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:55:53.331] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:55:53.331] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764124561042}
-[01:55:53.331] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[02:29:45.943] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+[01:35:47.770] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:35:49.050] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:35:49.050] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:35:49.050] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764643754327}
+[01:36:04.507] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:37:29.417] Server  LOG      ✓ Compiled in 87ms
+[01:37:37.625] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
 Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
-[02:29:46.561] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[02:29:46.760] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[02:29:46.760] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[02:29:46.760] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[02:29:46.760] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764126594434}
+[01:37:38.334] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:37:38.536] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:37:38.536] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:37:38.536] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764643864766}
+[01:37:38.536] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:38:58.704] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[01:38:59.351] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:38:59.569] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:38:59.569] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:38:59.569] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764643945798}
+[01:38:59.569] Browser WARN    Image with src "http://localhost:3000/logoiax3.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.

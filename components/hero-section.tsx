@@ -30,17 +30,17 @@ export default function HeroSection() {
         {/* Main headline */}
         <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in">
           <span className="text-balance">
-            Atendimento Inteligente para
+            Atendimento Inteligente com IA
             <br />
             <span className="bg-gradient-to-r from-primary via-secondary to-primary bg-clip-text text-transparent animate-gradient-shift">
-              Provedores de Internet
+               para Transformar seu Negócio
             </span>
           </span>
         </h1>
 
         {/* Subheadline */}
         <p className="text-lg sm:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto text-balance">
-          Automatize seu suporte com IA - totalmente autônomo ou semi-autônomo. Integração nativa com os principais sistemas do mercado.
+          Atendimento mais rápido e inteligente: uma IA que compreende áudios, organiza demandas e responde em segundos; Sua empresa reduz custos operacionais e ganha eficiência.
         </p>
 
         {/* CTA Buttons */}
@@ -56,7 +56,7 @@ export default function HeroSection() {
 
         {/* Floating badges */}
         <div className="flex flex-wrap justify-center gap-3 mt-12">
-          {['Integração MK-Auth', 'SGP', 'IXC', 'ISPFY'].map((badge, index) => (
+          {['Reconhecimento de Áudio', 'Respostas Instantâneas', 'Chat Bot Comercial', 'Vendas Inteligentes'].map((badge, index) => (
             <div
               key={badge}
               className="glass-effect px-4 py-2 rounded-lg text-sm text-muted-foreground animate-fade-in"
